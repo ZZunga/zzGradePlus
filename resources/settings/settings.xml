@@ -28,6 +28,12 @@
             <listEntry value="4">@Strings.Data3</listEntry>
         </settingConfig>
     </setting>
+    <setting propertyKey="@Properties.bgMode" title="@Strings.bgMode_title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.bgAuto</listEntry>
+            <listEntry value="1">@Strings.bgPlain</listEntry>
+        </settingConfig>
+    </setting>
     <setting propertyKey="@Properties.threshold" title="@Strings.ThresholdTitle">
         <settingConfig type="numeric" min="0" max="30"/>
     </setting>
@@ -85,12 +91,6 @@
             <listEntry value="7">@Strings.Color7</listEntry>
             <listEntry value="8">@Strings.Color8</listEntry>
             <listEntry value="9">@Strings.Color9</listEntry>
-        </settingConfig>
-    </setting>
-    <setting propertyKey="@Properties.bgMode" title="@Strings.bgMode_title">
-        <settingConfig type="list">
-            <listEntry value="0">@Strings.bgAuto</listEntry>
-            <listEntry value="1">@Strings.bgPlain</listEntry>
         </settingConfig>
     </setting>
 </settings>
