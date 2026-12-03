@@ -34,13 +34,15 @@ A rebuilt version of zzGrade.
 - Same typeface, sizes and layout as the other Plus data fields, so they look consistent side by side.
 
 [Supported devices]
-Edge 540 / 550 / 840 / 850 / 1040 / 1050 / 1060
+Edge 540 / 550 / 840 / 850 / 1040 / 1050 / 1060 / Explore 3 / Explore 3 Plus / MTB
 
 Change settings in the Garmin Connect IQ app or Garmin Express.
 
 [What's new]
 v1.0.4
-- Background "match device screen": the light background now uses the real Edge 1050/1060 color instead of pure white
+- Added support for Edge Explore 3, Edge Explore 3 Plus and Edge MTB.
+- Fixed the light background looking grey on Edge 1050 / 1060. It now matches the white of the built-in data fields.
+- Removed the "transparent" background option. With nothing painted, the previous frame was never cleared and the digits smeared on top of each other. Devices set to transparent switch to "match the device theme".
 v1.0.3
 - Fixed altitude and ascent overflowing the slot when shown in the large digits
 v1.0.2

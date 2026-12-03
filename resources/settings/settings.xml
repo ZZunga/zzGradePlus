@@ -91,7 +91,6 @@
         <settingConfig type="list">
             <listEntry value="0">@Strings.bgAuto</listEntry>
             <listEntry value="1">@Strings.bgPlain</listEntry>
-            <listEntry value="2">@Strings.bgClear</listEntry>
         </settingConfig>
     </setting>
 </settings>

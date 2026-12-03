@@ -7,3 +7,6 @@ edge550.resourcePath  = $(edge550.resourcePath);fonts/f420x600
 edge850.resourcePath  = $(edge850.resourcePath);fonts/f420x600
 edge1050.resourcePath = $(edge1050.resourcePath);fonts/f480x800
 edge1060.resourcePath = $(edge1060.resourcePath);fonts/f480x800
+edgeexplore3.resourcePath     = $(edgeexplore3.resourcePath);fonts/f360x640
+edgeexplore3plus.resourcePath = $(edgeexplore3plus.resourcePath);fonts/f360x640
+edgemtb.resourcePath          = $(edgemtb.resourcePath);fonts/f246x322
