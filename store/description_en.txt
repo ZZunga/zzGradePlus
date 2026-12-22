@@ -39,6 +39,8 @@ Edge 540 / 550 / 840 / 850 / 1040 / 1050 / 1060 / Explore 3 / Explore 3 Plus / M
 Change settings in the Garmin Connect IQ app or Garmin Express.
 
 [What's new]
+v1.0.5
+- Fixed an "@" character showing instead of the icon on Edge Explore 3 / Explore 3 Plus.
 v1.0.4
 - Added support for Edge Explore 3, Edge Explore 3 Plus and Edge MTB.
 - Fixed the light background looking grey on Edge 1050 / 1060. It now matches the white of the built-in data fields.

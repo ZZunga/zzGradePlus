@@ -5,7 +5,7 @@ import Toybox.WatchUi;
 class zzGradePlusApp extends Application.AppBase {
     private var _view as zzGradePlusView?;
 
-    const APP_VERSION = "1.0.4";
+    const APP_VERSION = "1.0.5";
 
     function initialize() { AppBase.initialize(); }
 
